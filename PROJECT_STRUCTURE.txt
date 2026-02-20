@@ -1,0 +1,55 @@
+Project Folder and File Structure
+=================================
+
+Purpose
+- This document describes the current project layout and serves as a starter template
+  for new projects using the same structure.
+
+Top-Level Layout
+- android/               Android platform runner and build files
+- assets/                Static assets (images, fonts, data)
+- build/                 Generated build output (do not edit)
+- ios/                   iOS platform runner and build files
+- lib/                   Main Dart source code
+- linux/                 Linux desktop runner and build files
+- macos/                 macOS desktop runner and build files
+- packages/              Local packages used by the app
+- screen/                App screen resources (custom to this repo)
+- test/                  Unit, widget, and integration tests
+- web/                   Web runner and assets
+- windows/               Windows desktop runner and build files
+
+Key Files
+- README.md              Project overview and setup notes
+- pubspec.yaml           Flutter package config and dependencies
+- pubspec.lock           Locked dependency versions (auto-generated)
+- analysis_options.yaml  Dart/Flutter lint rules
+- l10n.yaml              Localization config
+- devtools_options.yaml  DevTools configuration
+- sample.json            Sample data file (custom to this repo)
+- chavia.iml             IDE metadata (IntelliJ/Android Studio)
+
+lib/ Structure
+- lib/main.dart          Application entry point
+- lib/core/              Shared utilities, themes, and common services
+- lib/features/          Feature modules (group code by feature)
+
+assets/ Structure
+- assets/banner/         Banner images (example asset folder)
+
+packages/ Structure
+- packages/image_gallery_saver/  Local package used by the app
+
+Conventions
+- Keep generated output inside build/ and avoid committing it when possible.
+- Group app logic by feature under lib/features/ to keep the codebase scalable.
+- Put shared/reusable code under lib/core/.
+- Keep assets organized by type or feature inside assets/.
+- Add new local packages under packages/ and reference them in pubspec.yaml.
+
+New Project Checklist
+- Update README.md and project name in pubspec.yaml.
+- Remove unused platform folders if you do not target those platforms.
+- Create initial feature folders under lib/features/.
+- Add assets to assets/ and register them in pubspec.yaml.
+
