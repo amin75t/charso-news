@@ -50,8 +50,7 @@ class OtpPage extends StatelessWidget {
                       // OTP Input (5 boxes)
                       OtpInputField(
                         onCompleted: (otp) {
-                          // TODO: Automatically send to next page
-                          print("OTP Completed: $otp");
+                          context.go('/home');
                         },
                       ),
                       const SizedBox(height: 22),
@@ -76,7 +75,7 @@ class OtpPage extends StatelessWidget {
                         text: 'تایید',
                         fontSize: 16,
                         onPressed: () {
-                          // TODO: Verify OTP
+                          context.go('/home');
                         },
                       ),
                       const SizedBox(height: 8),
